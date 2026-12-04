@@ -40,7 +40,7 @@
             cmbService.FormattingEnabled = true;
             cmbService.Location = new Point(12, 12);
             cmbService.Name = "cmbService";
-            cmbService.Size = new Size(121, 23);
+            cmbService.Size = new Size(406, 23);
             cmbService.TabIndex = 0;
             // 
             // dtpStartDate
