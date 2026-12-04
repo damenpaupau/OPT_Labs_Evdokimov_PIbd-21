@@ -54,6 +54,9 @@ namespace ITServiceAccounting
             builder.RegisterType<DocReport>();
             builder.RegisterType<FormDirectoryReport>();
 
+            builder.RegisterType<TableReport>();
+            builder.RegisterType<FormServiceReport>();
+
             // Формы
             builder.RegisterType<MainForm>();
 
