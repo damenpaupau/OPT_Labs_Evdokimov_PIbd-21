@@ -1,5 +1,7 @@
 ﻿using Autofac;
+using ITServiceAccounting.forms;
 using ITServiceAccounting.interfaces;
+using ITServiceAccounting.Reports;
 using ITServiceAccounting.Repositories;
 using Microsoft.Extensions.Configuration;
 using Serilog;
@@ -48,6 +50,9 @@ namespace ITServiceAccounting
             builder.RegisterType<ContractRepository>()
                    .As<IContractRepository>()
                    .InstancePerDependency();
+
+            builder.RegisterType<DocReport>();
+            builder.RegisterType<FormDirectoryReport>();
 
             // Формы
             builder.RegisterType<MainForm>();
