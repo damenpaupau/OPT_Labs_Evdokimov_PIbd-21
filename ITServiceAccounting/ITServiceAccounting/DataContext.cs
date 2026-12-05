@@ -15,7 +15,7 @@ namespace ITServiceAccounting
         {
             if (!optionsBuilder.IsConfigured)
             {
-                optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=ITServiceAccountingDb;Username=postgres;Password=2619773461");
+                optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=ITServiceAccountingDb;Username=postgres;Password=postgres");
             }
         }
 
